@@ -1,7 +1,9 @@
-<script setup></script>
+<script setup>
+import InfiniteScrollDropdownComponent from './components/InfiniteScrollDropdownComponent.vue'
+</script>
 
 <template>
-  <div>App.vue</div>
+  <InfiniteScrollDropdownComponent showSearchField />
 </template>
 
 <style scoped></style>
